@@ -26,6 +26,7 @@ According to our research, we have found similar applications such as Flickr, sh
 
 5) What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
 We would be using-
+
 i)	Android Studio to design and develop our application – This comprises of the coding part which includes files such as – java and xml. Fragments will be used so that the reuse within the activities becomes easier.
 Course content- Android overview and first Android app, to help understand android studio.
 		 -Android User Interface notes, to help use fragments and various layouts.
